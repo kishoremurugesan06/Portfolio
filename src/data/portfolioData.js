@@ -218,24 +218,6 @@ export const portfolioData = {
       stack: ["Java", "JSP", "Servlet", "JDBC", "MySQL", "JavaScript", "Bootstrap 5", "HTML/CSS"],
       githubUrl: "https://github.com/kishoremurugesan06",
       liveUrl: null
-    },
-    {
-      id: "ghostkey",
-      num: "04",
-      cat: "Cybersecurity · AI & Cloud Storage",
-      title: "Ghost Key – AI-Driven Cloud Cryptographic Security",
-      status: "Completed",
-      shortDesc: "Multi-layered cryptographic cloud storage platform featuring ephemeral 'Ghost Keys', dual-channel OTP authorization, and real-time Gemini AI intrusion detection.",
-      fullDesc: "Engineered a zero-knowledge cloud file storage and encryption platform with dynamic ephemeral 'Ghost Key' cryptographic generation, multi-factor OTP verification (Email & SMS), and real-time AI-powered threat analysis using the Google Gemini AI API.",
-      highlights: [
-        "Ephemeral Cryptographic Key Pipeline: Developed client-side and server-side file encryption where decryption keys automatically expire and self-destruct after session completion.",
-        "AI-Powered Threat & Intrusion Intelligence: Integrated Google Gemini AI to analyze security event logs, evaluate anomalous patterns, and flag suspicious intrusion attempts in real time.",
-        "Dual-Channel Multi-Factor Verification: Implemented PyOTP time-based token generation paired with automated Email and SMS OTP dispatch for zero-trust authorization.",
-        "Zero-Trust Cloud Architecture: Engineered secure temporary expiring download links, brute-force lockout mechanisms, and tamper-resistant SQLite security logs."
-      ],
-      stack: ["Python", "Flask", "Google Gemini AI", "Cryptography / AES", "SQLite", "PyOTP", "REST API", "Cybersecurity"],
-      githubUrl: "https://github.com/kishoremurugesan06/Ghost_Key_Cloud_Security",
-      liveUrl: null
     }
   ],
 

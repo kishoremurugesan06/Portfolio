@@ -120,7 +120,7 @@ Open [http://localhost:4173](http://localhost:4173) to preview the production bu
 | **Academic Education** | ✅ | B.E CSE (KRCT Anna Univ), HSC, SSLC cards with grades and course tags |
 | **Technical Skills** | ✅ | Dual infinite animated marquees with emoji pills, plus organized category breakdown |
 | **Work Experience** | ✅ | Vertical timeline rail with animated fill for Techvolt Software CRM project |
-| **Projects Section** | ✅ | Unique Sports Wear, WebInsurer, Boutique Wholesale, Ghost Key Cloud Security |
+| **Projects Section** | ✅ | Unique Sports Wear, WebInsurer, Boutique Wholesale |
 | **Certifications & Services** | ✅ | 4 verified credentials (Udemy Full Stack, Azure, AI Security, 3D Devices) + 4 service offerings |
 | **Contact Section** | ✅ | Direct Call/SMS, WhatsApp, Email, LinkedIn, GitHub + Interactive Message Form with Confetti |
 | **Downloadable Resume** | ✅ | PDF file (`Kishore_M_Resume.pdf`) in `public/` + in-modal preview + print-ready document |
