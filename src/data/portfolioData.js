@@ -168,19 +168,20 @@ export const portfolioData = {
 
   projects: [
     {
-      id: "crm",
+      id: "uniquesportswear",
       num: "01",
-      cat: "Enterprise · Full Stack",
-      title: "Internal CRM System – Techvolt Software",
-      status: "Ongoing Enterprise System",
-      shortDesc: "Centralized internal CRM application that manages student internship workflows, real-time fee payment tracking, and automated certification registration.",
-      fullDesc: "Engineered an internal CRM application designed for managing student profiles, internship cohorts, and certification workflows. Features secure student record management, automated payment tracking, and real-time status updates.",
+      cat: "Manufacturing · Enterprise Web App",
+      title: "Unique Sports Wear – Manufacturing & Order Management System",
+      status: "Ongoing",
+      shortDesc: "Web-based sportswear manufacturing and order management platform covering customer order creation to final dispatch across seven role-based modules, deadlines, and rework workflows.",
+      fullDesc: "Developing a web-based system to manage sportswear manufacturing from customer order creation to final dispatch across seven role-based modules (Marketing, Designer, Printing, Fusing & Cutting, Dispatch, Designer Head, and Admin), featuring department-wise two-day deadlines, quality rework loops, and payment-based dispatch controls.",
       highlights: [
-        "Working on an internal CRM application that manages customers (students) and their internship details.",
-        "Handles payment tracking and certification registration for students in one centralized system.",
-        "Building REST APIs with Spring Boot and responsive screens for managing student records."
+        "Developing a web-based system to manage sportswear manufacturing from customer order creation to final dispatch, with seven role-based modules: Marketing, Designer, Printing, Fusing & Cutting, Dispatch, Designer Head, and Admin.",
+        "Implementing order tracking with department-wise two-day deadlines, overdue order highlighting, and alert notifications to employees.",
+        "Building quality-check and rework workflows that return defective designs or products to the responsible department, with status updates at every stage.",
+        "Adding Admin controls for employee login and access management, payment-based dispatch hold, and monitoring of employee performance and order progress."
       ],
-      stack: ["Java", "Spring Boot", "MySQL", "REST API", "Bootstrap 5", "Agile"],
+      stack: ["Java", "JSP", "Servlet", "JDBC", "MySQL", "JavaScript", "Bootstrap 5", "HTML/CSS"],
       githubUrl: "https://github.com/kishoremurugesan06",
       liveUrl: null
     },

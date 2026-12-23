@@ -33,7 +33,7 @@ dai/
 │   │   ├── Education.jsx          # Academic background cards (B.E, HSC, SSLC)
 │   │   ├── Skills.jsx             # Dual-direction infinite marquee & category grid
 │   │   ├── Experience.jsx         # Career timeline with animated rail for Techvolt Software
-│   │   ├── Projects.jsx           # Selected work: CRM System, WebInsurer, Boutique
+│   │   ├── Projects.jsx           # Selected work: Unique Sports Wear, WebInsurer, Boutique
 │   │   ├── Certifications.jsx     # Verified credentials & Services ("How I can help")
 │   │   ├── Contact.jsx            # Contact grid, quick links & interactive message form
 │   │   ├── Footer.jsx             # Back-to-top button & copyright
@@ -120,9 +120,9 @@ Open [http://localhost:4173](http://localhost:4173) to preview the production bu
 | **Academic Education** | ✅ | B.E CSE (KRCT Anna Univ), HSC, SSLC cards with grades and course tags |
 | **Technical Skills** | ✅ | Dual infinite animated marquees with emoji pills, plus organized category breakdown |
 | **Work Experience** | ✅ | Vertical timeline rail with animated fill for Techvolt Software CRM project |
-| **Projects Section** | ✅ | Ghost Key Cloud Security, Internal CRM System, WebInsurer, Boutique Wholesale |
+| **Projects Section** | ✅ | Unique Sports Wear, WebInsurer, Boutique Wholesale, Ghost Key Cloud Security |
 | **Certifications & Services** | ✅ | 4 verified credentials (Udemy Full Stack, Azure, AI Security, 3D Devices) + 4 service offerings |
 | **Contact Section** | ✅ | Direct Call/SMS, WhatsApp, Email, LinkedIn, GitHub + Interactive Message Form with Confetti |
-| **Downloadable Resume** | ✅ | PDF file (`Kishore_Resume.pdf`) in `public/` + in-modal preview + print-ready document |
+| **Downloadable Resume** | ✅ | PDF file (`Kishore_M_Resume.pdf`) in `public/` + in-modal preview + print-ready document |
 | **Custom Red Cursors** | ✅ | Styled arrow cursor and pointer hand matching the reference portfolio |
 | **Responsive Design** | ✅ | Pixel-perfect on desktop, tablet, and mobile screens |
