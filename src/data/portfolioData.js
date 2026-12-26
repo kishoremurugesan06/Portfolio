@@ -170,18 +170,18 @@ export const portfolioData = {
     {
       id: "uniquesportswear",
       num: "01",
-      cat: "Manufacturing · Enterprise Web App",
+      cat: "Textile & Garment Manufacturing",
       title: "Unique Sports Wear – Manufacturing & Order Management System",
       status: "Ongoing",
-      shortDesc: "Web-based sportswear manufacturing and order management platform covering customer order creation to final dispatch across seven role-based modules, deadlines, and rework workflows.",
-      fullDesc: "Developing a web-based system to manage sportswear manufacturing from customer order creation to final dispatch across seven role-based modules (Marketing, Designer, Printing, Fusing & Cutting, Dispatch, Designer Head, and Admin), featuring department-wise two-day deadlines, quality rework loops, and payment-based dispatch controls.",
+      shortDesc: "ERP-based web application that tracks orders from placement to dispatch, monitors departmental responsibilities, and identifies production delays.",
+      fullDesc: "ERP-based web application that tracks orders from placement to dispatch, monitors departmental responsibilities, and identifies production delays.",
       highlights: [
-        "Developing a web-based system to manage sportswear manufacturing from customer order creation to final dispatch, with seven role-based modules: Marketing, Designer, Printing, Fusing & Cutting, Dispatch, Designer Head, and Admin.",
-        "Implementing order tracking with department-wise two-day deadlines, overdue order highlighting, and alert notifications to employees.",
-        "Building quality-check and rework workflows that return defective designs or products to the responsible department, with status updates at every stage.",
-        "Adding Admin controls for employee login and access management, payment-based dispatch hold, and monitoring of employee performance and order progress."
+        "Developing Spring Boot REST APIs across 7 role-based modules covering orders, tasks, payments and production status.",
+        "Designing item-level rework flows that return only defective pieces to design or printing, leaving completed pieces unaffected.",
+        "Implementing mid-order quantity changes with department-wise acceptance, revised delivery dates and balance updates under one Order ID.",
+        "Building deadline tracking with delay reasons and Admin dashboards, with dispatch blocked until quality checks and full payment clear."
       ],
-      stack: ["Java", "JSP", "Servlet", "JDBC", "MySQL", "JavaScript", "Bootstrap 5", "HTML/CSS"],
+      stack: ["Java", "Spring Boot", "REST APIs", "MySQL", "JavaScript", "HTML", "CSS", "Bootstrap"],
       githubUrl: "https://github.com/kishoremurugesan06",
       liveUrl: null
     },
@@ -190,15 +190,16 @@ export const portfolioData = {
       num: "02",
       cat: "Insurance · Enterprise Web App",
       title: "WebInsurer – Smart Insurance Claim Management System",
-      status: "Ongoing",
-      shortDesc: "End-to-end digital insurance claim management platform for insurers, surveyors, and policyholders with 4 role-based modules and email OTP security.",
-      fullDesc: "Web-based platform for insurers, surveyors, and policy holders to manage insurance policies and claims digitally, replacing paper-heavy workflows with a rapid, audited 7-stage processing pipeline.",
+      status: "Completed",
+      shortDesc: "Centralized multi-insurer platform that manages vehicle insurance claims from online submission through damage assessment and approval to settlement.",
+      fullDesc: "Centralized multi-insurer platform that manages vehicle insurance claims from online submission through damage assessment and approval to settlement.",
       highlights: [
-        "Built 4 role-based modules (Admin, Insurer, Surveyor, Customer) with admin approval of insurer and surveyor accounts.",
-        "Secure customer login using policy number and date of birth, followed by email OTP verification.",
-        "Online claim submission with document upload, surveyor assignment, claim decisions, reports, and tracking across 7 claim stages (submitted to settled)."
+        "Developed Spring Boot REST APIs for policy and claim management across Admin, Insurer, Surveyor and Customer roles.",
+        "Implemented registration-free customer login using policy number and date of birth, verified by email OTP.",
+        "Built online claim filing from any city, independent of policy issuance location, with document uploads and status tracking.",
+        "Enabled insurers to assign approved surveyors, review assessment reports and approve or reject claims."
       ],
-      stack: ["Java", "Spring Boot", "MySQL", "REST API", "Bootstrap 5", "Email OTP"],
+      stack: ["Java", "Spring Boot", "REST APIs", "MySQL", "HTML", "CSS", "JavaScript"],
       githubUrl: "https://github.com/kishoremurugesan06",
       liveUrl: null
     },
