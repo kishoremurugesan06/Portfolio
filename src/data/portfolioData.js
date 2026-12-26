@@ -97,7 +97,7 @@ export const portfolioData = {
     row1: [
       { name: "Java", icon: "☕" },
       { name: "Spring Boot", icon: "🍃" },
-      { name: "Tailwind CSS", icon: "🌊" },
+      { name: "JSP & Servlets", icon: "⚙️" },
       { name: "JavaScript", icon: "⚡" },
       { name: "MySQL", icon: "🗄️" },
       { name: "SQL", icon: "📊" },
@@ -133,7 +133,7 @@ export const portfolioData = {
     },
     {
       title: "Frameworks & Libraries",
-      skills: ["Spring Boot", "Bootstrap 5", "HTML5", "CSS3", "Tailwind CSS"]
+      skills: ["Spring Boot", "Bootstrap 5", "HTML5", "CSS3"]
     },
     {
       title: "Databases & Storage",
@@ -262,7 +262,7 @@ export const portfolioData = {
       id: "fullstack-dev",
       title: "Full Stack Web Development",
       desc: "High-performance full-stack web applications featuring modern responsive frontends paired with robust Spring Boot microservices and MySQL databases.",
-      tags: ["Java", "Spring Boot", "MySQL", "REST API", "JavaScript", "Tailwind"]
+      tags: ["Java", "Spring Boot", "MySQL", "REST API", "JavaScript", "Bootstrap 5"]
     },
     {
       id: "backend-apis",
